@@ -1,4 +1,18 @@
-wpa2_crack/wpa2_crack/dump.pcap.7z
-wpa2_crack/wpa2_crack/DUMP-01.cap
-wpa2_crack/wpa2_crack/dump.pcap.7z
-wpa2_crack/wpa2_crack/DUMP-01.cap
+# Chiavi e certificati
+*.pem
+*.crt
+# Se vuoi comunque versionare solo la chiave pubblica di test:
+!public_key.pem
+
+# File cifrati, archivi e catture
+*.enc
+*.7z
+*.cap
+
+# Cartelle del lab
+targets/
+recovered/
+
+# Python
+__pycache__/
+*.py[cod]s
