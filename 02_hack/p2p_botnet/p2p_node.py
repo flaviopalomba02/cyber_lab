@@ -132,7 +132,7 @@ class P2PNode:
         try:
             data = received_data
             while len(data) < size:
-                chunk = peer_socket.recv(min(8192, size - len(data)))
+                chunk =  su k.recv(min(8192, size - len(data)))
                 if not chunk:
                     break
                 data += chunk
